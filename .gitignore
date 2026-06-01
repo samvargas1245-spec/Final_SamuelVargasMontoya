@@ -1,0 +1,16 @@
+.pio/
+
+.vscode/.browse.c_cpp.db*
+
+.vscode/ipch/
+
+build/
+
+sdkconfig.old
+
+*.bin
+
+*.elf
+
+.DS_Store
+
